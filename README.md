@@ -1,46 +1,22 @@
-# مغامرة أبطال اللغة العربية | Arabic Champions Adventure
+# فرسان الضاد – رحلة قلاع عُمان
+لعبة تعليمية لمادة «أحب لغتي» للصف الرابع الابتدائي (سلطنة عُمان)، مدرسة البشرى الخاصة.
 
-**[جرّب اللعبة الآن | Live demo](https://mohammed-abdelwahed.github.io/arabic-champions-grade4/)**
+## المحتوى
+١٧ محطة بين قلاع عُمان: الجملة الاسمية، أقسام الكلام، همزتا الوصل والقطع، ضمائر الرفع المتصلة، الضمائر المنفصلة، أسماء الإشارة للقريب والبعيد، الجملة الفعلية، الهمزة المتوسطة (ألف ونبرة، واو والسطر) والهمزة في آخر الكلمة، أدوات الربط وحروف العطف، علامات الترقيم، أساليب النفي والأمر والنداء والاستفهام، فقرة فهم «وطني عُمان»، وورشة التعبير (أعبّر عن حبي لوطني وقصة من خيالي).
+في كل محطة: درس مبسّط بالأمثلة، ثم تدريبات متنوعة (اختيار، تصنيف، توصيل، ترتيب جملة، علامات ترقيم)، والأخطاء تعود للطالب مرة أخرى في نهاية المحطة.
 
-An interactive learning game for the Arabic subject «أحب لغتي» (I Love My Language), Grade 4, Term 1 (parts 1 and 2), Sultanate of Oman. Works in any browser, no install, no account.
-
-لعبة تعليمية إلكترونية لمادة **أحب لغتي** للصف الرابع الأساسي، الفصل الدراسي الأول (الجزء الأول والجزء الثاني)، سلطنة عُمان.
-
-<img width="720" alt="Arabic Champions start screen" src="https://github.com/user-attachments/assets/c567b0f5-44be-4190-9501-683ec3b572aa" />
-
-## مميزات اللعبة | Features
-- ٢٠ يومًا و١٠ مستويات و١٢٠ تحديًا مبنية على دروس الكتابين.
-- نجوم وجواهر وشارات يومية ورئيسية ومفاتيح ذهبية وصناديق كنز وكأس ذهبي وشهادة إنجاز.
-- لوحة للمعلم (الرمز الافتراضي ١٢٣٤، ويمكن تغييره من داخلها) فيها تقدم الطلاب ووضع معاينة لفتح كل الأيام.
-- يُحفظ التقدم تلقائيًا في متصفح الطالب (localStorage) على نفس الجهاز. لنقل التقدم إلى جهاز آخر استخدم «حفظ التقدم برمز».
-- 20 days, 10 levels, 120 challenges. Stars, gems, badges, treasure chests, a golden cup and a completion certificate.
-- Teacher dashboard with student progress and a preview mode that unlocks every day.
-- No backend and no tracking: progress lives in the student's browser.
-
-## الفريق | Credits
-- مدرسة البشرى الخاصة، سلطنة عُمان
+## الاعتمادات
 - المشرفة: الأستاذة أميرة خرفوش
-- معلمة المادة (إعداد وتنفيذ): الأستاذة مروة محمود
+- معلمة المادة (إعداد وتنفيذ): الأستاذة مروة محمود، الصف الرابع أحادي، مادة أحب لغتي
 - برمجة: المهندس محمد عبد الواحد
+- للتواصل: https://wa.me/96871787129
 
-## التشغيل | Run and build
-افتح `index.html` في المتصفح، أو انشر المجلد على GitHub Pages أو أي استضافة ملفات ثابتة.
+## النشر
+ملفات الموقع: index.html و app.js و app.css. التقدم يُحفظ في متصفح الطالب. لفتح كل المحطات للمعاينة: اضغط على العلم أعلى الصفحة ٥ مرات.
+بناء المصدر: npx esbuild src/main.tsx --bundle --minify --outfile=app.js --loader:.jpg=dataurl --jsx=automatic
 
-Open `index.html` in a browser, or host the folder on any static host. To rebuild:
+## الأيقونات
+كل الرموز داخل اللعبة (القلاع، الرفيق شاهين/وضحى، القفل، الكأس، السماعة، المصباح…) أيقونات SVG مرسومة داخل المشروع في `src/icons.tsx`، وليست إيموجي. لذلك تظهر واحدة على كل هاتف ولا تتحول إلى مربعات فارغة على الأجهزة التي لا تدعم بعض الإيموجي.
 
-```bash
-npm install
-npx esbuild src/main.tsx --bundle --minify --outfile=app.js --loader:.jpg=dataurl --jsx=automatic --target=es2019
-```
-
-Stack: TypeScript and React, bundled with esbuild, hosted on GitHub Pages.
-
-## ملاحظات | Notes
-- الأسئلة صيغت من صفحات الكتابين المقررين، ويُنصح بمراجعتها من المعلمة قبل الاستخدام مع الطلاب.
-- شعار المدرسة والكتب المدرسية ملك لأصحابها.
-- Questions were written from the two prescribed textbooks and should be reviewed by the teacher. The school logo and textbooks belong to their owners.
-
-## الترخيص | License
-All rights reserved by the author for the code. Made for a specific school and class; please ask before reuse. Contact: https://wa.me/96871787129
-
-Author: [Mohammed Abdelwahed](https://github.com/mohammed-abdelwahed), software developer since 2007.
+## مصادر الصور
+صور القلاع والعلم من ويكيميديا كومنز (مجانية، مع نسب المصور): علم عُمان (OGL-om 1.0)، قلعة نزوى وقلعة نخل والجبل الأخضر: Andries Oudshoorn (CC BY-SA 2.0)، صحار: Vilphy Pulickan (CC BY 2.0)، الجلالي: Christoph Strässler (CC BY-SA 2.0)، الرستاق: Keirn OConnor (CC BY-SA 2.0)، الحزم وبركاء: Hans Birger Nilsen (CC BY-SA 2.0)، بهلا: Francisco Anzola (CC BY 2.0)، جبرين: Davide Mauro (CC BY-SA 4.0)، مطرح: Mohammad hajeer (CC BY 4.0)، صور: Dan Soley (CC BY-SA 3.0)، خصب: StellarD (CC BY-SA 3.0)، سمائل: Bykhetam (CC BY-SA 4.0). القائمة ظاهرة أيضًا أسفل اللعبة.
