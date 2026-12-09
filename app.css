@@ -49,3 +49,12 @@ label{display:block;font-weight:700;margin:10px 0}input,textarea{display:block;w
 .dayband span{color:#41524a;font-size:14px}
 .stn .when{color:#7a5a2a;font-weight:700;font-size:14px;background:#f4ecd8;border-radius:99px;padding:2px 12px;margin-top:2px}
 .stn:disabled{opacity:.62}
+.creditband{display:flex;align-items:center;gap:14px;background:linear-gradient(100deg,#0b7d3b,#0a5f2d);border:3px solid #e0a800;border-radius:18px;padding:14px 16px;margin-top:16px;color:#fff;box-shadow:0 6px 18px #0b7d3b33}
+.creditband .logo{width:64px;height:64px;object-fit:contain;border-radius:12px;background:#fff;padding:3px;flex:0 0 auto}
+.cbtext{min-width:0}
+.cblabel{margin:0;font-size:14px;font-weight:700;color:#ffe9a8}
+.cbname{margin:2px 0;font-size:27px;font-weight:800;line-height:1.25}
+.cbteacher{margin:4px 0 0;font-size:15px;color:#e6f3e8}
+.cbteacher b{color:#ffe9a8}
+@media(max-width:420px){.cbname{font-size:23px}}
+.cbsub{margin:2px 0 0;font-size:14px;color:#cfe6d4}
