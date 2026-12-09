@@ -141,7 +141,7 @@ export function App() {
                 {screen !== 'intro' && saved.ready && <TopBar g={g} student={student} st={st} onHome={() => go('home')} />}
                 {body}
                 {saved.message && <p className="lg-savenote" role="status">{saved.message}</p>}
-                <footer className="lg-footer"><span>مدرسة البشرى الخاصة – سلطنة عُمان</span><strong>برمجة: المهندس محمد عبد الواحد</strong><a className="lg-wa" href="https://wa.me/96871787129" target="_blank" rel="noopener noreferrer">تواصل عبر واتساب</a></footer>
+                <footer className="lg-footer"><span>مدرسة البشرى الخاصة – سلطنة عُمان</span></footer>
             </div>
         </FileCard>
     );
