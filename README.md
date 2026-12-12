@@ -1,4 +1,6 @@
 # فرسان الضاد – رحلة قلاع عُمان
+
+**[العب مباشرة | Play it live](https://mohammed-abdelwahed.github.io/arabic-champions-grade4/)**
 لعبة تعليمية لمادة «أحب لغتي» للصف الرابع الابتدائي (سلطنة عُمان)، مدرسة البشرى الخاصة.
 
 ## المحتوى
@@ -21,3 +23,11 @@
 
 ## مصادر الصور
 صور القلاع والعلم من ويكيميديا كومنز (مجانية، مع نسب المصور): علم عُمان (OGL-om 1.0)، قلعة نزوى وقلعة نخل والجبل الأخضر: Andries Oudshoorn (CC BY-SA 2.0)، صحار: Vilphy Pulickan (CC BY 2.0)، الجلالي: Christoph Strässler (CC BY-SA 2.0)، الرستاق: Keirn OConnor (CC BY-SA 2.0)، الحزم وبركاء: Hans Birger Nilsen (CC BY-SA 2.0)، بهلا: Francisco Anzola (CC BY 2.0)، جبرين: Davide Mauro (CC BY-SA 4.0)، مطرح: Mohammad hajeer (CC BY 4.0)، صور: Dan Soley (CC BY-SA 3.0)، خصب: StellarD (CC BY-SA 3.0)، سمائل: Bykhetam (CC BY-SA 4.0)، قلعة الميراني ووادي بني خالد: Diego Delso (CC BY-SA 4.0)، جبل شمس: freddie marriage (CC0). القائمة ظاهرة أيضًا أسفل اللعبة.
+
+## الحقوق وإعادة الاستخدام | License and reuse
+
+جميع الحقوق محفوظة للمؤلف. اللعبة مصنوعة لمدرسة ومعلمة محددتين؛ يُرجى الاستئذان قبل إعادة استخدام الكود أو المحتوى التعليمي أو الصور. صور القلاع والعلم لها تراخيصها الخاصة الموضحة في قسم «مصادر الصور» أعلاه.
+
+All rights reserved by the author. This game was made for a specific school and teacher; please ask before reusing the code, educational content, or images. Castle and flag images keep the individual licenses listed under “مصادر الصور” above.
+
+Author: [Mohammed Abdelwahed](https://github.com/mohammed-abdelwahed), software developer since 2007, founder of Digital Nuqta.
