@@ -1,0 +1,20 @@
+{
+  "name": "فرسان الضاد – رحلة قلاع عُمان",
+  "short_name": "فرسان الضاد",
+  "description": "لعبة تعليمية لمادة أحب لغتي للصف الرابع في سلطنة عُمان.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f3e8",
+  "theme_color": "#0b6b35",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
