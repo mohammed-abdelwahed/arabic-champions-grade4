@@ -1,1 +1,25 @@
-{"name":"arabic-champions","private":true,"version":"1.0.0","dependencies":{"react":"18.3.1","react-dom":"18.3.1"},"devDependencies":{"esbuild":"0.25.0","@types/react":"18.3.1","@types/react-dom":"18.3.1"}}
+{
+  "name": "arabic-champions",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.0",
+    "@types/react": "18.3.1",
+    "@types/react-dom": "18.3.1"
+  },
+  "description": "Arabic Grade 4 educational game for Oman",
+  "homepage": "https://mohammed-abdelwahed.github.io/arabic-champions-grade4/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mohammed-abdelwahed/arabic-champions-grade4.git"
+  },
+  "license": "UNLICENSED",
+  "scripts": {
+    "build": "esbuild src/main.tsx --bundle --minify --outfile=app.js --loader:.jpg=dataurl --jsx=automatic",
+    "preview": "python3 -m http.server 8000"
+  }
+}
